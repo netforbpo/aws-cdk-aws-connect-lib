@@ -1,8 +1,7 @@
-import { defineConfig } from "@nikovirtala/projen-vitest/lib/bundled-define-config";
+import { defineConfig } from "@nikovirtala/projen-constructs/lib/vitest-define-config";
 
 export default defineConfig({
-  test: 
-  {
+  "test": {
     "bail": 0,
     "coverage": {
       "enabled": true,
@@ -33,7 +32,7 @@ export default defineConfig({
     "typecheck": {
       "enabled": true,
       "checker": "tsc --noEmit",
-      "tsconfig": "tsconfig.dev.json"
+      "tsconfig": "test/tsconfig.json"
     },
     "update": true,
     "expect": {

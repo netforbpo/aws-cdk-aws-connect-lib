@@ -1,7 +1,7 @@
 {
   "dependencies": [
     {
-      "name": "@nikovirtala/projen-vitest",
+      "name": "@nikovirtala/projen-constructs",
       "type": "build"
     },
     {

@@ -1,4 +1,5 @@
-import { Vitest } from '@nikovirtala/projen-vitest';
+// import { Vitest } from '@nikovirtala/projen-vitest';
+import { Vitest } from '@nikovirtala/projen-constructs';
 import { awscdk, javascript, release } from 'projen';
 
 const project = new awscdk.AwsCdkConstructLibrary({
@@ -30,7 +31,7 @@ const project = new awscdk.AwsCdkConstructLibrary({
   releaseTrigger: release.ReleaseTrigger.manual(),
   stability: 'experimental',
   devDeps: [
-    '@nikovirtala/projen-vitest',
+    '@nikovirtala/projen-constructs',
     'vitest-plugin-set',
   ],
   jest: false,
@@ -47,7 +48,8 @@ project.package.addField('publishConfig', {
 project.package.addKeywords('aws', 'connect', 'aws-cdk');
 
 new Vitest(project, {
-  extraConfig: {
+  vitestVersion: '^4',
+  extraTestConfig: {
     expect: {
       requireAssertions: true,
     },

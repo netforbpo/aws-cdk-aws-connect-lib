@@ -35,7 +35,7 @@
     "organization": true
   },
   "devDependencies": {
-    "@nikovirtala/projen-vitest": "patch:@nikovirtala/projen-vitest@npm%3A2.1.33#~/.yarn/patches/@nikovirtala-projen-vitest-npm-2.1.33-4935219e07.patch",
+    "@nikovirtala/projen-constructs": "^0.5.16",
     "@stylistic/eslint-plugin": "^2",
     "@types/node": "^26.6.4",
     "@typescript-eslint/eslint-plugin": "^8",
