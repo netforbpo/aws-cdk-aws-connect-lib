@@ -14,6 +14,7 @@ export * from './email_address';
 export * from './quick_connect';
 export * from './hierarchy_group';
 export * from './user';
+export * from './predefined_attribute';
 export * from './routing_profile';
 export * from './security_profile';
 export * from './storage_config';
