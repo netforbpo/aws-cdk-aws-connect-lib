@@ -1,4 +1,15 @@
 
+## [0.3.5](https://github.com/netforbpo/aws-cdk-aws-connect-lib/compare/v0.3.4...v0.3.5) (2026-11-30)
+
+### Features
+
+* add in predefined attribute resource ([8593160](https://github.com/netforbpo/aws-cdk-aws-connect-lib/commit/859316078fcd416bf4bfdbd21228d7861bcf5448))
+* switch to projen-constructs to get Vitest configuration ([c6357e9](https://github.com/netforbpo/aws-cdk-aws-connect-lib/commit/c6357e92b39a8081cbd6b7501b65395ad0a88d7d))
+
+### Bug Fixes
+
+* correct finding existing routing profiles ([76f5ebd](https://github.com/netforbpo/aws-cdk-aws-connect-lib/commit/76f5ebdb9ecfefcdbc60d0d3a0a41067d647d6a0))
+
 ## [0.3.4](https://github.com/netforbpo/aws-cdk-aws-connect-lib/compare/v0.3.3...v0.3.4) (2026-10-29)
 
 ### Features
