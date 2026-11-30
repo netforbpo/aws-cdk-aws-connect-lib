@@ -168,7 +168,7 @@ export class RoutingProfile extends Resource implements IRoutingProfile {
     if (response && response[0]) {
       instance = {
         instanceArn: options.instanceArn,
-        userArn: response[0].RoutingProfileArn,
+        routingProfileArn: response[0].RoutingProfileArn,
         name: response[0].Name,
       };
     }
